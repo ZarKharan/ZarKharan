@@ -5,7 +5,7 @@
 <br />
 
 <div align="center">
-  <h1>Hello, I'm Nadzar 👋</h1>
+  <h1>Hello, I'm Nadzar </h1>
   <p><strong>Building intelligent systems where hardware meets software.</strong></p>
   <p>
     <sub>
@@ -209,7 +209,7 @@ Currently, I'm building projects that integrate sensors, microcontrollers, cloud
 
 ---
 
-## Play With Me 🎮
+## Play With Me 
 
 <div align="center">
   <p><sub><strong>PAC-MAN CONTRIBUTION GRAPH</strong></sub></p>
